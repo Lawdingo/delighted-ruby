@@ -1,2 +1,4 @@
 Gemfile.lock
 *.gem
+config.bat
+node_modules
